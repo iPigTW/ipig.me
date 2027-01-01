@@ -129,4 +129,9 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
+# This project uses yarn (see packageManager in package.json).
+# A committed bun.lock makes Cloudflare Pages pick bun instead — keep it out.
+bun.lock
+bun.lockb
+
 .DS_Store

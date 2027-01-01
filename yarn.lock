@@ -2546,6 +2546,28 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ipig.me@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "ipig.me@workspace:."
+  dependencies:
+    "@mantine/core": "npm:7.16.2"
+    "@mantine/hooks": "npm:7.16.2"
+    "@types/node": "npm:22.10.7"
+    "@types/react": "npm:19.2.2"
+    "@types/react-dom": "npm:19.0.3"
+    eslint: "npm:9.18.0"
+    eslint-config-next: "npm:15.1.5"
+    next: "npm:15.1.5"
+    postcss: "npm:^8.5.1"
+    postcss-preset-mantine: "npm:1.17.0"
+    postcss-simple-vars: "npm:^7.0.1"
+    react: "npm:19.2.0"
+    react-dom: "npm:19.2.0"
+    react-icons: "npm:^5.5.0"
+    typescript: "npm:5.7.3"
+  languageName: unknown
+  linkType: soft
+
 "is-array-buffer@npm:^3.0.1, is-array-buffer@npm:^3.0.2":
   version: 3.0.2
   resolution: "is-array-buffer@npm:3.0.2"
@@ -3107,28 +3129,6 @@ __metadata:
   checksum: 10c0/655d110220983c1a4b9c0c679a2e8016d4b67f6e9c7b5435ff5979ecdb20d0813f4dec0a08674fcbdd4846a3f07edbb50a36811fd37930b94aaa0d9daceb017e
   languageName: node
   linkType: hard
-
-"mantine-minimal-next-template@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "mantine-minimal-next-template@workspace:."
-  dependencies:
-    "@mantine/core": "npm:7.16.2"
-    "@mantine/hooks": "npm:7.16.2"
-    "@types/node": "npm:22.10.7"
-    "@types/react": "npm:19.2.2"
-    "@types/react-dom": "npm:19.0.3"
-    eslint: "npm:9.18.0"
-    eslint-config-next: "npm:15.1.5"
-    next: "npm:15.1.5"
-    postcss: "npm:^8.5.1"
-    postcss-preset-mantine: "npm:1.17.0"
-    postcss-simple-vars: "npm:^7.0.1"
-    react: "npm:19.2.0"
-    react-dom: "npm:19.2.0"
-    react-icons: "npm:^5.5.0"
-    typescript: "npm:5.7.3"
-  languageName: unknown
-  linkType: soft
 
 "math-intrinsics@npm:^1.1.0":
   version: 1.1.0
