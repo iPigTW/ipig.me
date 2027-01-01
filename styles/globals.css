@@ -1,0 +1,23 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* keep anchors clear of the sticky header */
+}
+
+::selection {
+  background: rgba(119, 136, 247, 0.35);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Let the background photo peek through cards */
+.mantine-Card-root,
+.mantine-Paper-root {
+  background-color: rgba(21, 24, 33, 0.68);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}

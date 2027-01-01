@@ -1,0 +1,170 @@
+/* Shared visual effects: background photo, hero backdrop, scroll reveals, chips, hovers. */
+
+/* --- Fixed background photo + readability scrim -------------------------- */
+
+.bgImage {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image: url("/mygo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bgOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* Raise --bg-dim (0–1) to dim the photo further; lower to show more of it. */
+  --bg-dim: 0.72;
+  background: linear-gradient(
+    rgba(10, 12, 17, calc(var(--bg-dim) - 0.06)),
+    rgba(10, 12, 17, var(--bg-dim)) 45%,
+    rgba(10, 12, 17, calc(var(--bg-dim) + 0.06))
+  );
+}
+
+/* --- Hero backdrop: faint grid ------------------------------------------ */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.gridOverlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(
+    ellipse 90% 75% at 50% 0%,
+    #000 30%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 90% 75% at 50% 0%,
+    #000 30%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* --- Typewriter caret ---------------------------------------------------- */
+
+.caret {
+  display: inline-block;
+  width: 3px;
+  height: 1.05em;
+  margin-left: 3px;
+  vertical-align: text-bottom;
+  background: var(--mantine-color-brand-5);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* --- Scroll hint --------------------------------------------------------- */
+
+.scrollHint {
+  animation: bob 1.8s ease-in-out infinite;
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+/* --- Scroll reveal -------------------------------------------------------- */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.revealVisible {
+  opacity: 1;
+  transform: none;
+}
+
+/* --- Cards & chips --------------------------------------------------------- */
+
+.cardHover {
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cardHover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(119, 136, 247, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.875rem;
+  color: var(--mantine-color-dark-1);
+}
+
+/* --- Nav link underline --------------------------------------------------- */
+
+.navLink {
+  position: relative;
+}
+
+.navLink::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -3px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--mantine-color-brand-5);
+  transition: right 0.25s ease;
+}
+
+.navLink:hover::after {
+  right: 0;
+}
+
+/* --- Respect reduced motion ----------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .revealVisible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .caret,
+  .scrollHint {
+    animation: none;
+  }
+}
