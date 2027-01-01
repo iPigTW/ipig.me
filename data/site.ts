@@ -57,7 +57,7 @@ export type Social = {
 export const socials: Social[] = [
   {
     label: "Discord",
-    handle: "ipig",
+    handle: "ipigdev",
     href: "https://discord.com/users/1113319860760494161",
     icon: FaDiscord,
     color: "#5865F2",
