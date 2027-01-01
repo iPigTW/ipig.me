@@ -5,7 +5,7 @@ import { MantineProvider } from "@mantine/core";
 import { theme } from "../theme";
 
 const description =
-  "Portfolio of iPig — a 14-year-old developer from Taiwan building Discord bots, study apps and web experiences.";
+  "Portfolio of iPig — a 15-year-old developer from Taiwan building Discord bots, study apps and web experiences.";
 
 export default function App({ Component, pageProps }: any) {
   return (

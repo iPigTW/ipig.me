@@ -1,6 +1,6 @@
 # ipig.me
 
-Personal portfolio website of **iPig** — a 14-year-old developer from Taiwan.
+Personal portfolio website of **iPig** — a 15-year-old developer from Taiwan.
 
 Built with [Next.js](https://nextjs.org) (Pages Router, static export) and
 [Mantine v7](https://mantine.dev).
