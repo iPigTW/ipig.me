@@ -31,7 +31,6 @@ export function Projects() {
               withBorder
               h="100%"
               className={classes.cardHover}
-              style={{ borderColor: "rgba(255, 255, 255, 0.07)" }}
             >
               <Group justify="space-between" align="flex-start" mb="sm">
                 <Box

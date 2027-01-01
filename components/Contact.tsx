@@ -26,7 +26,6 @@ export function Contact() {
               h="100%"
               className={classes.cardHover}
               style={{
-                borderColor: "rgba(255, 255, 255, 0.07)",
                 display: "block",
                 color: "inherit",
                 textDecoration: "none",

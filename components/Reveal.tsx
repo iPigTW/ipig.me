@@ -34,7 +34,7 @@ export function Reveal({ children, delay = 0 }: RevealProps) {
   return (
     <Box
       ref={ref}
-      className={visible ? classes.revealVisible : classes.reveal}
+      className={`${classes.reveal} ${visible ? classes.revealVisible : ""}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {children}

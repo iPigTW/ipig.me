@@ -16,7 +16,6 @@ export function Skills() {
               withBorder
               h="100%"
               className={classes.cardHover}
-              style={{ borderColor: "rgba(255, 255, 255, 0.07)" }}
             >
               <Title order={4} fz="md" mb="md">
                 {group.title}
