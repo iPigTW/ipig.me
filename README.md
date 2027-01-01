@@ -7,11 +7,15 @@ Built with [Next.js](https://nextjs.org) (Pages Router, static export) and
 
 ## Development
 
+Requires Node.js `>=22.22.2` (see `.nvmrc` — Cloudflare Pages reads this).
+
 ```bash
 yarn dev      # start the dev server
 yarn build    # static export to ./out
 yarn lint     # eslint
 ```
+
+Deployed on Cloudflare Pages: build command `yarn build`, output directory `out`.
 
 ## Structure
 
